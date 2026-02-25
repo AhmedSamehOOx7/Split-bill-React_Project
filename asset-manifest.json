@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Split-bill-React_Project/static/css/main.f38a3276.css",
+    "main.js": "/Split-bill-React_Project/static/js/main.22a61748.js",
+    "index.html": "/Split-bill-React_Project/index.html",
+    "main.f38a3276.css.map": "/Split-bill-React_Project/static/css/main.f38a3276.css.map",
+    "main.22a61748.js.map": "/Split-bill-React_Project/static/js/main.22a61748.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f38a3276.css",
+    "static/js/main.22a61748.js"
+  ]
+}
